@@ -7,3 +7,5 @@ Om met een projectgroep te gaan werken aan een fantastisch OPEN project waarin e
 
 ### Doel
 Dat betekent dat we het doel van onderwijs, het leren, openstellen voor het publiek domein om het onderwijzen weer ten dienste van het leren te stellen.
+
+![learn or educate](http://www.familychristianacademy.com/wp-content/uploads/2015/10/i-am-always-ready-to-learn.png)
