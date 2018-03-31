@@ -1,3 +1,5 @@
+Skillshare [link](https://www.skillshare.com)
+
 Family Christian academy [link](https://familychristianacademydotcom.wordpress.com/2015/08/29/enrollment/)
 
 Udacity [https://eu.udacity.com](https://eu.udacity.com)
